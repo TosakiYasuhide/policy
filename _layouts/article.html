@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>{{ page.title }} | 戸崎やすひで</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", Meiryo, sans-serif; background: #ffffff; color: #1a1a1a; line-height: 1.8; margin: 0; }
+    header { background: #1f4e79; color: #ffffff; padding: 1rem 1.5rem; }
+    header a { color: #ffffff; text-decoration: none; }
+    main { max-width: 720px; margin: 0 auto; padding: 2rem 1.5rem; }
+    h1 { color: #1f4e79; font-size: 1.7rem; line-height: 1.5; margin: 0 0 0.3rem; }
+    h2, h3 { color: #1f4e79; margin-top: 2.5rem; }
+    h2 { font-size: 1.35rem; }
+    .date { color: #666; font-size: 0.95rem; margin: 0 0 2rem; }
+    p { margin: 0 0 1.5rem; }
+    figure { margin: 0 0 2rem; text-align: center; }
+    figure img { max-width: 100%; max-height: 560px; height: auto; border-radius: 8px; }
+    figcaption { color: #666; font-size: 0.9rem; }
+    .policy { border-top: 1px solid #ddd; margin-top: 3rem; padding-top: 1rem; }
+    footer { border-top: 1px solid #ddd; margin-top: 3rem; padding: 1.5rem; font-size: 0.9rem; color: #555; }
+  </style>
+</head>
+<body>
+<header><a href="../">考え方と政策 ｜ 戸崎やすひで</a></header>
+<main>
+<h1>{{ page.title }}</h1>
+<p class="date">{{ page.date | date: "%Y年%-m月%-d日" }}{% if page.revised %}（{{ page.revised }} 加筆）{% endif %}</p>
+{{ content }}
+<p class="policy">関係する政策：<a href="../">{{ page.policy }}</a></p>
+</main>
+<footer><p>© 戸崎やすひで</p></footer>
+</body>
+</html>
