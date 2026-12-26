@@ -27,7 +27,7 @@
 <h1>{{ page.title }}</h1>
 <p class="date">{{ page.date | date: "%Y年%-m月%-d日" }}{% if page.revised %}（{{ page.revised }} 加筆）{% endif %}</p>
 {{ content }}
-<p class="policy">関係する政策：<a href="../">{{ page.policy }}</a></p>
+<p class="policy">関係する政策：{% assign list = page.policy | split: "／" %}{% for item in list %}{% if item contains "①" %}{% assign id = "p1" %}{% elsif item contains "②" %}{% assign id = "p2" %}{% elsif item contains "③" %}{% assign id = "p3" %}{% elsif item contains "④" %}{% assign id = "p4" %}{% elsif item contains "⑤" %}{% assign id = "p5" %}{% elsif item contains "⑥" %}{% assign id = "p6" %}{% elsif item contains "⑦" %}{% assign id = "p7" %}{% else %}{% assign id = "souron" %}{% endif %}<a href="../#{{ id }}">{{ item }}</a>{% unless forloop.last %}／{% endunless %}{% endfor %}</p>
 </main>
 <footer><p>© 戸崎やすひで</p></footer>
 </body>
