@@ -8,7 +8,7 @@ policy: "③移動・交通"
 
 <figure>
   <img src="../images/2026-07-17-koukyou-koutsuu-1.jpg" alt="駅前に停まる赤い「ゆうがおバス」">
-  <figcaption>おもちゃのまち駅東口。獨協医大病院へ向かう「ゆうがおバス」</figcaption>
+  <figcaption>おもちゃのまち駅西口。獨協医大病院へ向かう「ゆうがおバス」</figcaption>
 </figure>
 
 近所に、コミュニティバスの停留所があります。<br>
