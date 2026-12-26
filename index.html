@@ -78,11 +78,16 @@ h3 {
       color: #1f4e79;
     }
 
+    .updated { margin-top: 2.5rem; color: #666; font-size: 0.9rem; }
     .profile .title {
       margin-top: 0.2rem;
       color: #666;
       font-size: 0.95rem;
     }
+    .profile.side { display: flex; justify-content: center; align-items: center; gap: 1.8rem; text-align: left; }
+    .profile.side .name { margin-top: 0; }
+    .profile .bio { margin-top: 0.4rem; font-size: 0.95rem; line-height: 1.8; color: #444; }
+    @media (max-width: 480px) { .profile.side { gap: 1.1rem; } .profile.side img { width: 110px; height: 110px; } }
     footer {
       border-top: 1px solid #ddd;
       margin-top: 3rem;
@@ -132,18 +137,14 @@ h3 {
 
 <main>
 
-<h2>このページについて</h2>
-<p>
-チラシでは伝えきれない内容を掲載しています。<br>
-必要なときに、関心のある項目をご覧ください。<br>
-</p>
-
-<div class="profile">
+<div class="profile side">
   <img src="tosaki_yasuhide.png" alt="戸崎やすひで">
-  <div class="name">戸崎やすひで</div>
-  <div class="title">壬生町議会議員</div>
+  <div class="text">
+    <div class="name">戸崎やすひで</div>
+    <div class="bio">壬生町議会議員（3期目）<br>壬生町消防団員<br>さつまいもの製造販売<br>5人の子どもの父</div>
+  </div>
 </div>
-  
+
 <h2>私が大切にしていること</h2>
 <p class="summary">
 <strong>毎日の暮らしが、安心して続く町</strong>
@@ -155,27 +156,13 @@ h3 {
 誰もが経験や能力を生かし、<br>
 地域の一員として参加し、<br>
 必要なときに協力し合える。<br>
-そのような環境を、急激な変化ではなく、静かに丁寧に整えていく。<br>
-これが、これからの地方政治に求められていると考えています。<br>
-</p><br><br>
-
+そのような環境を、急激な変化ではなく、静かに丁寧に整えていきます。
+</p>
 <h2 id="souron">政策の考え方</h2>
 <p>
 私の政策の根底にある考え方は、<br>
-<strong>「人・制度・地域をつなぎ、協力しやすい仕組みを整えること」</strong>です。<br>
-協力が信頼に、信頼が安心につながり、安心が壬生町の持続的発展の土台となると考えています。
+<strong>「人・制度・地域をつなぎ、協力しやすい仕組みを整えること」</strong>です。
 </p>
-<div class="related">関連記事<br>
-<a href="articles/2026-12-01-hoikushi.html">子どもは減っているのに、なぜ保育士が足りないのか</a>（2026年12月1日）<br>
-<a href="articles/2026-08-11-iinkai-chousa.html">【委員会調査のまとめ】人口流入を、住宅・仕事・次の受入能力へ接続する</a>（2026年8月11日）<br>
-<a href="articles/2026-07-07-shoutotsu.html">衝突と、その向こう側へ （多様性について考える）</a>（2026年7月7日）<br>
-<a href="articles/2026-06-24-asshukuki.html">議会は民意の圧縮機なのか</a>（2026年6月24日）<br>
-<a href="articles/2026-06-20-saimu-futan.html">インフレ時代の債務負担行為</a>（2026年6月20日）<br>
-<a href="articles/2026-06-03-ai.html">地方議会ほどAIが必要な、本当の理由</a>（2026年6月3日）<br>
-<a href="articles/2026-05-20-nougyou-shuraku-haisui.html">農業集落排水から考える人口減少時代の地域デザイン</a>（2026年5月20日）<br>
-<a href="articles/2026-04-24-fukagyaku.html">不可逆は先、可逆は後 ─ 判断の順序</a>（2026年4月24日）<br>
-</div>
-
 <h3 id="p1">① 防災・命</h3>
   <div class="policy-banner">
   <img src="tosaki1gazou.png" alt="ハートを抱える女の子">
@@ -184,7 +171,6 @@ h3 {
 <strong>考えなくても行動できる防災体制を目指します。</strong>
 </p>
 <p>
-災害時に最も重要なのは、「考えなくても行動できる状態」を日頃から整えておくことです。<br>
 本町は、役場、消防団、常備消防などが日頃から連携し、防災の土台が整っています。<br>
 私は、その土台を生かしながら、特に避難支援が必要な方へのマイ・タイムラインの普及などを進め、<br>
 一人ひとりが迷わず避難できる環境づくりを大切にします。<br>
@@ -194,7 +180,6 @@ h3 {
 <div class="related">関連記事<br>
 <a href="articles/2026-04-28-takadatebashi.html">高舘橋付近の溢水と治水について</a>（2026年4月28日）<br>
 </div>
-<br>
 
 <h3 id="p2">② 健康・安全</h3>
 <div class="policy-banner">
@@ -211,7 +196,6 @@ h3 {
 <div class="related">関連記事<br>
 <a href="articles/2026-04-28-takadatebashi.html">高舘橋付近の溢水と治水について</a>（2026年4月28日）<br>
 </div>
-<br>
 
 <h3 id="p3">③ 移動・交通</h3>
 <div class="policy-banner">
@@ -221,14 +205,12 @@ h3 {
 <strong>目的地で安心して用を済ませられる移動環境を目指します。</strong>
 </p>
 <p>
-移動の目的は、交通手段そのものではありません。<br>
-安心して出かけ、用事を済ませ、無理なく帰ってこられることです。<br>
+安心して出かけ、用事を済ませ、無理なく帰ってこられることを大切にします。<br>
 町内の交通に加え、広域交通との接続も視野に入れながら、暮らしの流れに沿った移動環境づくりを進めます。
 </p>
 <div class="related">関連記事<br>
 <a href="articles/2026-07-17-koukyou-koutsuu.html">公共交通の役割は、人を運ぶことではない。</a>（2026年7月17日）<br>
 </div>
-<br><br>
 
 <h3 id="p4">④ 見守り・地域</h3>
 <div class="policy-banner">
@@ -246,7 +228,6 @@ h3 {
 <a href="articles/2026-07-07-shoutotsu.html">衝突と、その向こう側へ （多様性について考える）</a>（2026年7月7日）<br>
 <a href="articles/2026-06-03-ai.html">地方議会ほどAIが必要な、本当の理由</a>（2026年6月3日）<br>
 </div>
-<br><br>
 
 <h3 id="p5">⑤ 子育て・教育</h3>
 <div class="policy-banner">
@@ -265,7 +246,6 @@ h3 {
 <a href="articles/2026-06-08-jikozou.html">自己像はいつから檻になるのか</a>（2026年6月8日）<br>
 <a href="articles/2026-05-30-shoushika.html">少子化は「価値観の劣化」ではなく、「生物OSと文明OS」との衝突である。</a>（2026年5月30日）<br>
 </div>
-<br>
 
 <h3 id="p6">⑥ 暮らしと仕事</h3>
 <div class="policy-banner">
@@ -276,15 +256,13 @@ h3 {
 </p>
 <p>
 暮らしや仕事は、大きな問題がなくても、小さな負担が積み重なることで不安につながります。<br>
-新産業団地の整備や商工会との連携を通じて、新しい雇用を生み出すとともに、今ある仕事や商いが続けられる環境を整えていきます。<br>
-仕事を増やすだけではなく、「仕事が続く町」を目指します。
+新産業団地の整備や商工会との連携を通じて、新しい雇用を生み出すとともに、今ある仕事や商いが続けられる環境を整えていきます。
 </p>
 <div class="related">関連記事<br>
 <a href="articles/2026-12-01-hoikushi.html">子どもは減っているのに、なぜ保育士が足りないのか</a>（2026年12月1日）<br>
 <a href="articles/2026-08-11-iinkai-chousa.html">【委員会調査のまとめ】人口流入を、住宅・仕事・次の受入能力へ接続する</a>（2026年8月11日）<br>
 <a href="articles/2026-05-04-chiikijunkan.html">支援ではなく、地域循環の設計</a>（2026年5月4日）<br>
 </div>
-<br>
 
 <h3 id="p7">⑦ 農業・環境</h3>
 <div class="policy-banner">
@@ -302,19 +280,7 @@ h3 {
 <a href="articles/2026-07-01-shigen-junkan.html">資源循環の単位は、自治体ではなく経済圏である</a>（2026年7月1日）<br>
 <a href="articles/2026-05-20-nougyou-shuraku-haisui.html">農業集落排水から考える人口減少時代の地域デザイン</a>（2026年5月20日）<br>
 </div>
-<br><br>
 
-<h2>むすびに</h2>
-<p>
-私は、地方政治とは、地域の協力を積み重ねていく営みだと考えています。<br>
-住民、行政、議会、地域団体、それぞれが役割を果たし、必要なときに力を合わせられる地域は、変化にも強く、安心して暮らし続けることができます。<br>
-これからも、一つひとつの課題に丁寧に向き合い、身近な安心を積み重ねながら、地域の協力と信頼を育てる町政を進めていきます。<br><br><br>
-
-※このページの内容は、地域の課題や議論の積み重ねを踏まえて随時更新しています。<br>
-最終更新日：{{ site.time | date: "%s" | plus: 32400 | date: "%Y年%-m月%-d日" }}
-<!-- built: {{ site.time }} -->
-</p>
-  
 <h2 id="articles">記事一覧</h2>
 <p>
 政策や地域課題について、考える過程を記録しています。
@@ -366,6 +332,9 @@ h3 {
 ・<a href="articles/2026-05-20-nougyou-shuraku-haisui.html">農業集落排水から考える人口減少時代の地域デザイン</a>（2026年5月20日）
 </p>
 </div>
+
+<p class="updated">最終更新日：{{ site.time | date: "%s" | plus: 32400 | date: "%Y年%-m月%-d日" }}</p>
+<!-- built: {{ site.time }} -->
 
 </main> 
 <footer> 
