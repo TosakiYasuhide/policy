@@ -84,10 +84,19 @@ h3 {
       color: #666;
       font-size: 0.95rem;
     }
-    .profile.side { display: flex; justify-content: center; align-items: center; gap: 1.8rem; text-align: left; }
+    .profile.side { display: flex; justify-content: flex-start; align-items: center; gap: 1.8rem; text-align: left; margin-bottom: 1.8rem; }
     .profile.side .name { margin-top: 0; }
     .profile .bio { margin-top: 0.4rem; font-size: 0.95rem; line-height: 1.8; color: #444; }
     @media (max-width: 480px) { .profile.side { gap: 1.1rem; } .profile.side img { width: 110px; height: 110px; } }
+    .profile-text { margin: 0 0 3rem; text-align: left; }
+    .profile-text p { margin: 0 0 1.2rem; }
+    .latest { list-style: none; margin: 0; padding: 0; }
+    .latest li { padding: 0.9rem 0; border-bottom: 1px solid #e5e5e5; }
+    .latest li:first-child { border-top: 1px solid #e5e5e5; }
+    .latest a { display: block; line-height: 1.6; }
+    .latest .date { display: block; margin-top: 0.2rem; color: #666; font-size: 0.9rem; }
+    .latest-more { margin: 1rem 0 0; }
+    .values { margin: 1.5rem 0; font-size: 1.1rem; line-height: 2; }
     footer {
       border-top: 1px solid #ddd;
       margin-top: 3rem;
@@ -141,24 +150,38 @@ h3 {
   <img src="tosaki_yasuhide.png" alt="戸崎やすひで">
   <div class="text">
     <div class="name">戸崎やすひで</div>
-    <div class="bio">壬生町議会議員（3期目）<br>壬生町消防団員<br>さつまいもの製造販売<br>5人の子どもの父</div>
+    <div class="bio">壬生町議会議員（3期目）<br>壬生町消防団員</div>
   </div>
 </div>
 
+<div class="profile-text">
+<p>壬生町生まれ、干瓢問屋の三代目として育つ。</p>
+<p>「売家と唐様で書く三代目」にならないように、厳しく育てられたものの、耐えられず逸脱。</p>
+<p>子どもの頃は毎日、近所の黒川で遊んでいた。<br>
+趣味はザリガニ釣り。</p>
+<p>小中高とサッカー部に所属。<br>
+ポジションはベンチ一筋。</p>
+<p>大学に行かせてもらったが、勉強をせず、留年を繰り返す。</p>
+<p>実家に帰り、社会の厳しさを実感。</p>
+<p>現在は、さつまいもを育てて売っている。</p>
+<p>中学校の同級生だった妻と、5人の子どもを育てている。</p>
+</div>
+
+<h2>最近、考えていること</h2>
+{% assign latest = site.pages | where: "layout", "article" | where_exp: "item", "item.date" | sort: "date" | reverse %}
+<ul class="latest">
+{% for item in latest limit: 3 %}
+  <li><a href="{{ item.url | remove_first: "/" }}">{{ item.title | escape }}</a><span class="date">{{ item.date | date: "%Y年%-m月%-d日" }}</span></li>
+{% endfor %}
+</ul>
+<p class="latest-more"><a href="#articles">記事一覧を見る →</a></p>
+
 <h2>私が大切にしていること</h2>
-<p class="summary">
-<strong>毎日の暮らしが、安心して続く町</strong>
+<p class="values">
+人と人とのつながり。<br>
+安心と安全を実感できる政治。
 </p>
-<p>
-これからは、人口減少が進む地域と、そうでない地域との差が広がることが予想されます。<br>
-だからこそ、地域を支える人材の裾野を広げることが重要です。<br>
-年齢、性別や国籍にかかわらず、<br>
-誰もが経験や能力を生かし、<br>
-地域の一員として参加し、<br>
-必要なときに協力し合える。<br>
-そのような環境を、急激な変化ではなく、静かに丁寧に整えていきます。
-</p>
-<h2 id="souron">政策の考え方</h2>
+<h2 id="souron">7つの政策</h2>
 <p>
 私の政策の根底にある考え方は、<br>
 <strong>「人・制度・地域をつなぎ、協力しやすい仕組みを整えること」</strong>です。
